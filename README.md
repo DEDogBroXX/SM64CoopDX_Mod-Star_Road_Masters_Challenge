@@ -15,3 +15,5 @@ C4, C7, B1, B2, MC and two Overworld stars; totaling 40 stars. So because of
 this, the levels are obsolete and not as polished, and have been improved on
 greatly. So the demo version isn't recommended unless you're curious, but
 they don't represent what's to come. Full release comes out in 2024 with 150 stars.
+
+Have Fun!
