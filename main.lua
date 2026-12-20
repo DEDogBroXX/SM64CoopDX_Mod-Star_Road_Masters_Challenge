@@ -1,0 +1,3 @@
+-- name: Star Road \\#006400\\Master Challenge
+-- description: Authors: LocaMash, Trueballer21.\n\nPorted By \\#0056bb\\\D\\#0056ff\\o\\#0080ff\\g\\#00aaff\\B\\#00d4ff\\r\\#00b7ff\\o\
+-- incompatible: romhack
