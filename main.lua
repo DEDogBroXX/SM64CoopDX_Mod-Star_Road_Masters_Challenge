@@ -1,3 +1,3 @@
 -- name: Star Road \\#006400\\Master Challenge
--- description: Authors: LocaMash, Trueballer21.\n\nPorted By \\#0056bb\\\D\\#0056ff\\o\\#0080ff\\g\\#00aaff\\B\\#00d4ff\\r\\#00b7ff\\o\
+-- description: Star Road Masters Challenge is a hack that aims to add a creative spin on Super Mario Star Road, in a similar vein to SM64 Masters Challenge, but with more innovative platforming as well as some storytelling.\n\nNOTE: It's currently still an old demo from late 2020; consisting of C2, C3, C4, C7, B1, B2, MC and two Overworld stars; totaling 40 stars. So because of this, the levels are obsolete and not as polished, and have been improved on greatly. So the demo version isn't recommended unless you're curious, but they don't represent what's to come. Full release comes out in 2024 with 150 stars.\n\nAuthors: LocaMash, Trueballer21.\n\nPorted By \\#0056bb\\\D\\#0056ff\\o\\#0080ff\\g\\#00aaff\\B\\#00d4ff\\r\\#00b7ff\\o\
 -- incompatible: romhack
